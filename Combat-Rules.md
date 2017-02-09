@@ -7,3 +7,4 @@
         - it's a hit if value of roll + strength modifier > armour class of C2  
             - if it's a hit then, roll dice associated with weapon 
                 - Damage = Dice roll + (strength modifier if it's a melee weapon, or dex modifier if it's ranged)
+                - New Hit Points of C2 = Hit Points of C2 - Damage
