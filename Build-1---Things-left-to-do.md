@@ -1,0 +1,26 @@
+Things left to do:
+- Items:
+    - [ ] Adding dice sides and rolls for weapons
+- Characters:
+    - [ ] Adding all items in create/edit dialog box
+    - [ ] Modifying items level based on characters level
+- Unit tests (at least 3 each):
+    - [ ] Rahul
+    - [ ] Saitej
+    - [ ] Supreet
+    - [ ] Priyanka
+    - [ ] Shikha
+- Conventions (making sure your code follows all the conventions):
+    - [ ] Rahul
+    - [ ] Saitej
+    - [ ] Supreet
+    - [ ] Priyanka
+    - [ ] Shikha
+- API Docs (making sure your classes are well documented and follow (conventions)[conventions]):
+    - [ ] Rahul
+    - [ ] Saitej
+    - [ ] Supreet
+    - [ ] Priyanka
+    - [ ] Shikha
+- Architectural Design (class design)
+    
