@@ -16,7 +16,7 @@
     - [ ] Supreet
     - [ ] Priyanka
     - [ ] Shikha
-- API Docs (making sure your classes are well documented and follow (conventions)[conventions]):
+- API Docs (making sure your classes are well documented and follow [conventions](conventions)):
     - [ ] Rahul
     - [ ] Saitej
     - [ ] Supreet
