@@ -1,6 +1,7 @@
 ###Things left to do:###
-- Items (responsible priyanka/shikha):
-    - [ ] Adding dice sides and rolls for weapons
+- Items:
+    - [ ] Adding dice sides and rolls for weapons (responsible priyanka/shikha)
+    - [ ] edit issues with items dialog box (responsible saitej)
 - Characters (responsible supreet):
     - [ ] Adding all items in create/edit dialog box
     - [ ] Modifying items level based on characters level
