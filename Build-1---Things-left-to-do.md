@@ -1,7 +1,7 @@
 Things left to do:
-- Items:
+- Items (responsible priyanka/shikha):
     - [ ] Adding dice sides and rolls for weapons
-- Characters:
+- Characters (responsible supreet):
     - [ ] Adding all items in create/edit dialog box
     - [ ] Modifying items level based on characters level
 - Unit tests (at least 3 each):
@@ -22,5 +22,5 @@ Things left to do:
     - [ ] Supreet
     - [ ] Priyanka
     - [ ] Shikha
-- Architectural Design (class design)
+- Architectural Design (class design) (responsible saitej)
     
