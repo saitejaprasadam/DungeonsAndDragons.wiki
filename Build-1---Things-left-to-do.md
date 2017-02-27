@@ -2,6 +2,7 @@
 - Items:
     - [ ] Adding dice sides and rolls for weapons (responsible priyanka/shikha)
     - [ ] edit issues with items dialog box (responsible saitej)
+    - [ ] remove wisdom and charisma from ring class modifiers
 - Characters (responsible supreet):
     - [x] Adding all items in create/edit dialog box
     - [x] Modifying items level based on characters level
