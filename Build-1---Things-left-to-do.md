@@ -1,4 +1,6 @@
 ###Things left to do:###
+- **Maps:**
+    - [ ] Allowing player to create maps of different sizes. It's currently locked to 5 x 5.
 - Items:
     - [ ] Adding dice sides and rolls for weapons (responsible priyanka/shikha)
     - [ ] edit issues with items dialog box (responsible saitej)
