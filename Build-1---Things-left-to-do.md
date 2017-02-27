@@ -27,5 +27,5 @@
     - [ ] Supreet
     - [ ] Priyanka
     - [ ] Shikha
-- [ ] Architectural Design (class design) (responsible saitej)
+- [x] Architectural Design (class design) (responsible saitej)
 - [ ] Presentation (responsibile supreet)
