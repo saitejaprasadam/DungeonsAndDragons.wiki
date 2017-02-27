@@ -8,7 +8,7 @@
 - Characters (responsible supreet):
     - [x] Adding all items in create/edit dialog box
     - [x] Modifying items level based on characters level
-    - [ ] Create Data/characters directory automatically if it doesn't exist
+    - [x] Create Data/characters directory automatically if it doesn't exist
 - Unit tests (at least 3 each):
     - [ ] Rahul
     - [ ] Saitej
