@@ -3,8 +3,9 @@
     - [ ] Adding dice sides and rolls for weapons (responsible priyanka/shikha)
     - [ ] edit issues with items dialog box (responsible saitej)
 - Characters (responsible supreet):
-    - [ ] Adding all items in create/edit dialog box
-    - [ ] Modifying items level based on characters level
+    - [x] Adding all items in create/edit dialog box
+    - [x] Modifying items level based on characters level
+    - [ ] Create Data/characters directory automatically if it doesn't exist
 - Unit tests (at least 3 each):
     - [ ] Rahul
     - [ ] Saitej
