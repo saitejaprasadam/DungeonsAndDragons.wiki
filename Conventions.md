@@ -26,6 +26,7 @@
 **Folder Names**
 - In small case and with consecutive words simply concatenated together
     - e.g. `somefoldername`
+
 **Variable Names**
 - Starting with small cased letter and camel cased
     - e.g. `someVariableName`
@@ -41,7 +42,7 @@
 ***
 ###Comments###
 **Class comments**
-- Should contain: a small summary, `@author`, `@version`
+- Should contain: a small summary, `@author`, `@version`, '@since'
 
 **Method Comment**
 - Should contain: a small summary, `@param` and `@return` where applicable
