@@ -21,15 +21,18 @@
 **Class/Interface Names**
 - CamelCase Names 
     - e.g. `SomeClass`
+
 **Folder Names**
 - In small case and with consecutive words simply concatenated together
     - e.g. `somefoldername`
 **Variable Names**
 - Starting with small cased letter and camel cased
     - e.g. `someVariableName`
+
 **Constant Names**
 - Upper cased and separated by underscores
     - e.g. `SOME_CONSTANT`
+
 **Method Names**
 - Starting with small cased letter and camel cased
     - e.g. `someMethod`
