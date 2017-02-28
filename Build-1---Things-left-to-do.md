@@ -16,13 +16,13 @@
     - [ ] Priyanka
     - [ ] Shikha
 - Conventions (making sure your code follows all the conventions):
-    - [ ] Rahul
+    - [y] Rahul
     - [x] Saitej
     - [ ] Supreet
     - [ ] Priyanka
     - [ ] Shikha
 - API Docs (making sure your classes are well documented and follow [conventions](conventions)):
-    - [ ] Rahul
+    - [y] Rahul
     - [x] Saitej
     - [ ] Supreet
     - [ ] Priyanka
