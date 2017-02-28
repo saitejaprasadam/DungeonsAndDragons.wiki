@@ -12,9 +12,10 @@
 - Within method functionality (if the method is long) to describe different parts of the functionality
 
 **Folder structure**
-- view related codes in src/views folder
-- any class that modifies the state of the application in the src/models folder
-- any xml file goes in Data folder
+- View related codes in src/views folder
+- Any class that modifies the state of the application in the src/models folder
+- All xml file will be present in Data folder.
+- All image files will be present in img folder.
 
 ***
 ###Naming###
