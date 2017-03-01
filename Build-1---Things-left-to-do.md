@@ -13,19 +13,19 @@
 - Unit tests (at least 3 each):
     - [ ] Rahul
     - [ ] Saitej
-    - [ ] Supreet
+    - [x] Supreet
     - [ ] Priyanka
     - [ ] Shikha
 - Conventions (making sure your code follows all the conventions):
     - [x] Rahul
     - [x] Saitej
-    - [ ] Supreet
+    - [x] Supreet
     - [ ] Priyanka
     - [ ] Shikha
 - API Docs (making sure your classes are well documented and follow [conventions](conventions)):
     - [x] Rahul
     - [x] Saitej
-    - [ ] Supreet
+    - [x] Supreet
     - [ ] Priyanka
     - [ ] Shikha
 - [x] Architectural Design (class design) (responsible saitej)
