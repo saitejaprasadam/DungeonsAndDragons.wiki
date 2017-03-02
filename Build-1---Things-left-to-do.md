@@ -29,4 +29,4 @@
     - [x] Priyanka
     - [x] Shikha
 - [x] Architectural Design (class design) (responsible saitej)
-- [ ] Presentation (responsibile supreet)
+- [x] Presentation (responsibile supreet)
