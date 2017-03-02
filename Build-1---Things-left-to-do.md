@@ -3,16 +3,16 @@
     - [x] Allowing player to create maps of different sizes. It's currently locked to 5 x 5.
 - Items:
     - [ ] Adding dice sides and rolls for weapons (responsible priyanka/shikha)
-    - [ ] edit issues with items dialog box (responsible saitej)
+    - [x] edit issues with items dialog box (responsible saitej)
     - [ ] remove wisdom and charisma from ring class modifiers (responsible priyanka/shikha)
-    - [ ] items level should not be changeable when edited (responsible priyanka/shikha)
+    - [x] items level should not be changeable when edited (responsible priyanka/shikha)
 - Characters (responsible supreet):
     - [x] Adding all items in create/edit dialog box
     - [x] Modifying items level based on characters level
     - [x] Create Data/characters directory automatically if it doesn't exist
 - Unit tests (at least 3 each):
-    - [ ] Rahul
-    - [ ] Saitej
+    - [x] Rahul
+    - [x] Saitej
     - [x] Supreet
     - [ ] Priyanka
     - [ ] Shikha
@@ -20,13 +20,13 @@
     - [x] Rahul
     - [x] Saitej
     - [x] Supreet
-    - [ ] Priyanka
-    - [ ] Shikha
+    - [x] Priyanka
+    - [x] Shikha
 - API Docs (making sure your classes are well documented and follow [conventions](conventions)):
     - [x] Rahul
     - [x] Saitej
     - [x] Supreet
-    - [ ] Priyanka
-    - [ ] Shikha
+    - [x] Priyanka
+    - [x] Shikha
 - [x] Architectural Design (class design) (responsible saitej)
 - [ ] Presentation (responsibile supreet)
