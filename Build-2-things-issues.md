@@ -1,0 +1,1 @@
+* Character down key not working during game play
