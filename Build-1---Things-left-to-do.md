@@ -1,4 +1,4 @@
-###Things left to do:###
+### Things left to do:
 - **Maps:**
     - [x] Allowing player to create maps of different sizes. It's currently locked to 5 x 5.
 - Items:
