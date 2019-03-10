@@ -1,8 +1,8 @@
-##SOEN Team 13 Conventions:
+# Coding Conventions:
 
-###File Organization###
+### File Organization
 **Indentation**
-- 4 spaces or a tab with 4 spaces
+- 4 spaces or a tab with 4 spaces...
 
 **Braces**
 - Allman style braces
@@ -18,7 +18,7 @@
 - All image files will be present in img folder.
 
 ***
-###Naming###
+### Naming
 **Class/Interface Names**
 - CamelCase Names 
     - e.g. `SomeClass`
@@ -40,7 +40,7 @@
     - e.g. `someMethod`
 
 ***
-###Comments###
+### Comments
 **Class comments**
 - Should contain: a small summary, `@author`, `@version`, '@since'
 
