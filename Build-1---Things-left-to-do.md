@@ -2,9 +2,9 @@
 - **Maps:**
     - [x] Allowing player to create maps of different sizes. It's currently locked to 5 x 5.
 - Items:
-    - [ ] Adding dice sides and rolls for weapons (responsible priyanka/shikha)
+    - [x] Adding dice sides and rolls for weapons (responsible priyanka/shikha)
     - [x] edit issues with items dialog box (responsible saitej)
-    - [ ] remove wisdom and charisma from ring class modifiers (responsible priyanka/shikha)
+    - [x] remove wisdom and charisma from ring class modifiers (responsible priyanka/shikha)
     - [x] items level should not be changeable when edited (responsible priyanka/shikha)
 - Characters (responsible supreet):
     - [x] Adding all items in create/edit dialog box
@@ -14,8 +14,8 @@
     - [x] Rahul
     - [x] Saitej
     - [x] Supreet
-    - [ ] Priyanka
-    - [ ] Shikha
+    - [x] Priyanka
+    - [x] Shikha
 - Conventions (making sure your code follows all the conventions):
     - [x] Rahul
     - [x] Saitej
